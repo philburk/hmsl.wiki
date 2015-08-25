@@ -4,6 +4,6 @@
 
 ## Usage Guides
 
-[[HMSL on Macintosh|mac-notes]]
+[[HMSL on Macintosh|Macintosh-Notes]]
 
 ## Using on Windows
